@@ -1,24 +1,24 @@
 {
- "games": 1180,
+ "games": 1198,
  "results": {
-  "wins": 549,
-  "draws": 38,
-  "losses": 593
+  "wins": 560,
+  "draws": 39,
+  "losses": 599
  },
  "white": {
-  "games": 592,
+  "games": 599,
   "results": {
-   "wins": 293,
-   "draws": 21,
-   "losses": 278
+   "wins": 296,
+   "draws": 22,
+   "losses": 281
   },
   "openings": [
    {
     "name": "Scotch Game",
-    "games": 149,
+    "games": 151,
     "results": {
-     "wins": 83,
-     "draws": 4,
+     "wins": 84,
+     "draws": 5,
      "losses": 62
     }
    },
@@ -33,9 +33,9 @@
    },
    {
     "name": "Scandinavian Defense",
-    "games": 54,
+    "games": 55,
     "results": {
-     "wins": 23,
+     "wins": 24,
      "draws": 0,
      "losses": 31
     }
@@ -61,20 +61,20 @@
   ]
  },
  "black": {
-  "games": 588,
+  "games": 599,
   "results": {
-   "wins": 256,
+   "wins": 264,
    "draws": 17,
-   "losses": 315
+   "losses": 318
   },
   "openings": [
    {
     "name": "Sicilian Defense",
-    "games": 165,
+    "games": 169,
     "results": {
-     "wins": 67,
+     "wins": 70,
      "draws": 4,
-     "losses": 94
+     "losses": 95
     }
    },
    {
@@ -97,20 +97,20 @@
    },
    {
     "name": "Queen's Pawn Game",
-    "games": 56,
+    "games": 58,
     "results": {
-     "wins": 26,
+     "wins": 28,
      "draws": 1,
      "losses": 29
     }
    },
    {
     "name": "Benoni Defense",
-    "games": 39,
+    "games": 40,
     "results": {
      "wins": 20,
      "draws": 1,
-     "losses": 18
+     "losses": 19
     }
    }
   ]

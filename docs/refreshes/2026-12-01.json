@@ -1,0 +1,158 @@
+{
+ "format_version": 2,
+ "day": "2026-12-01",
+ "new_game_files": [
+  "chesscom-2026-12-01.pgn",
+  "lichess-2026-12-01.pgn"
+ ],
+ "new_games": {
+  "games": 18,
+  "moves": {
+   "opening": 90,
+   "middlegame": 158,
+   "endgame": 306
+  }
+ },
+ "identity_checks": {
+  "Stockfish 19 at depth 18": {
+   "compared": 300,
+   "differences": 0
+  },
+  "Stockfish 19 Lite WASM at depth 14": {
+   "compared": 300,
+   "differences": 0
+  }
+ },
+ "analyses_added": {
+  "Stockfish 19 at depth 18": 496,
+  "Stockfish 19 Lite WASM at depth 14": 502
+ },
+ "model_records_added": 99,
+ "level_break": {
+  "at": null,
+  "previous": null,
+  "is_new": false,
+  "training_games": 932,
+  "searches": [
+   {
+    "first_game": 0,
+    "first_game_at": "2025-06-01T15:18:44",
+    "games": 932,
+    "split": 729,
+    "split_at": "2026-06-24T16:45:50",
+    "level_before": 0.12451993008540327,
+    "level_after": 0.10095797998269847,
+    "difference": 0.023561950102704454,
+    "threshold": 0.03253004609577273,
+    "is_break": false
+   }
+  ]
+ },
+ "opening_book": {
+  "positions_before": 205,
+  "positions_after": 213,
+  "added": 8,
+  "dropped": 0,
+  "changed": 0
+ },
+ "profiles": {
+  "blunder_profile": {
+   "opening mean loss, open positions": {
+    "before": 25.103547784756408,
+    "after": 25.106169536866744
+   },
+   "middlegame mean loss, open positions": {
+    "before": 102.6435004093514,
+    "after": 102.36615550174872
+   },
+   "endgame mean loss, open positions": {
+    "before": 125.27306775621382,
+    "after": 125.1826935936873
+   }
+  },
+  "improbability": {
+   "opening share at or below 1%": {
+    "before": 0.0419047619047619,
+    "after": 0.03766478342749529
+   },
+   "opening middle 80% of games, low": {
+    "before": null,
+    "after": null
+   },
+   "opening middle 80% of games, high": {
+    "before": null,
+    "after": null
+   },
+   "middlegame share at or below 1%": {
+    "before": 0.022968949383241174,
+    "after": 0.022708158116063918
+   },
+   "middlegame middle 80% of games, low": {
+    "before": 0,
+    "after": 0
+   },
+   "middlegame middle 80% of games, high": {
+    "before": 0.1,
+    "after": 0.1
+   },
+   "endgame share at or below 1%": {
+    "before": 0.02973168963016679,
+    "after": 0.029601336834566724
+   },
+   "endgame middle 80% of games, low": {
+    "before": 0,
+    "after": 0
+   },
+   "endgame middle 80% of games, high": {
+    "before": 0.09090909090909091,
+    "after": 0.09090909090909091
+   }
+  },
+  "loss": {
+   "opening middle 80% of games, low": {
+    "before": null,
+    "after": null
+   },
+   "opening middle 80% of games, high": {
+    "before": null,
+    "after": null
+   },
+   "middlegame middle 80% of games, low": {
+    "before": 23.1,
+    "after": 23
+   },
+   "middlegame middle 80% of games, high": {
+    "before": 156.7,
+    "after": 157
+   },
+   "endgame middle 80% of games, low": {
+    "before": 44.46153846153846,
+    "after": 43.8
+   },
+   "endgame middle 80% of games, high": {
+    "before": 207.48275862068965,
+    "after": 207
+   }
+  }
+ },
+ "new_games_matching": {
+  "measurement": "2026-12-01.json",
+  "games": 18,
+  "moves": 554,
+  "group": {
+   "measured_on": [
+    "2026-11-02",
+    "2026-12-01"
+   ],
+   "months": [
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "status": "waiting",
+   "games": 38,
+   "moves": 1183,
+   "figures": null
+  }
+ }
+}
