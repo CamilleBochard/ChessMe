@@ -1,0 +1,223 @@
+{
+ "format_version": 2,
+ "day": "2027-01-01",
+ "new_game_files": [
+  "chesscom-2027-01-01.pgn"
+ ],
+ "new_games": {
+  "games": 13,
+  "moves": {
+   "opening": 65,
+   "middlegame": 130,
+   "endgame": 324
+  }
+ },
+ "identity_checks": {
+  "Stockfish 19 at depth 18": {
+   "compared": 300,
+   "differences": 0
+  },
+  "Stockfish 19 Lite WASM at depth 14": {
+   "compared": 300,
+   "differences": 0
+  }
+ },
+ "analyses_added": {
+  "Stockfish 19 at depth 18": 417,
+  "Stockfish 19 Lite WASM at depth 14": 420
+ },
+ "model_records_added": 41,
+ "level_break": {
+  "at": null,
+  "previous": null,
+  "is_new": false,
+  "training_games": 944,
+  "searches": [
+   {
+    "first_game": 0,
+    "first_game_at": "2025-06-01T15:18:44",
+    "games": 944,
+    "split": 729,
+    "split_at": "2026-06-24T16:45:50",
+    "level_before": 0.12451993008540327,
+    "level_after": 0.10150986933859514,
+    "difference": 0.02301006074680785,
+    "threshold": 0.03225731501684263,
+    "is_break": false
+   }
+  ]
+ },
+ "opening_book": {
+  "positions_before": 213,
+  "positions_after": 217,
+  "added": 5,
+  "dropped": 1,
+  "changed": 0
+ },
+ "profiles": {
+  "blunder_profile": {
+   "opening mean loss, open positions": {
+    "before": 25.106169536866744,
+    "after": 25.076744955342374
+   },
+   "middlegame mean loss, open positions": {
+    "before": 102.36615550174872,
+    "after": 102.60810211860651
+   },
+   "endgame mean loss, open positions": {
+    "before": 125.1826935936873,
+    "after": 124.64702788006312
+   }
+  },
+  "improbability": {
+   "opening share at or below 1%": {
+    "before": 0.03766478342749529,
+    "after": 0.03717472118959108
+   },
+   "opening middle 80% of games, low": {
+    "before": null,
+    "after": null
+   },
+   "opening middle 80% of games, high": {
+    "before": null,
+    "after": null
+   },
+   "middlegame share at or below 1%": {
+    "before": 0.022708158116063918,
+    "after": 0.02262253875157101
+   },
+   "middlegame middle 80% of games, low": {
+    "before": 0,
+    "after": 0
+   },
+   "middlegame middle 80% of games, high": {
+    "before": 0.1,
+    "after": 0.1
+   },
+   "endgame share at or below 1%": {
+    "before": 0.029601336834566724,
+    "after": 0.029418742586002373
+   },
+   "endgame middle 80% of games, low": {
+    "before": 0,
+    "after": 0
+   },
+   "endgame middle 80% of games, high": {
+    "before": 0.09090909090909091,
+    "after": 0.09090909090909091
+   }
+  },
+  "loss": {
+   "opening middle 80% of games, low": {
+    "before": null,
+    "after": null
+   },
+   "opening middle 80% of games, high": {
+    "before": null,
+    "after": null
+   },
+   "middlegame middle 80% of games, low": {
+    "before": 23,
+    "after": 23
+   },
+   "middlegame middle 80% of games, high": {
+    "before": 157,
+    "after": 157.8
+   },
+   "endgame middle 80% of games, low": {
+    "before": 43.8,
+    "after": 43.38461538461539
+   },
+   "endgame middle 80% of games, high": {
+    "before": 207,
+    "after": 207
+   }
+  }
+ },
+ "new_games_matching": {
+  "measurement": "2027-01-01.json",
+  "games": 13,
+  "moves": 519,
+  "group": {
+   "measured_on": [
+    "2026-11-02",
+    "2026-12-01",
+    "2027-01-01"
+   ],
+   "months": [
+    "2026-10",
+    "2026-11",
+    "2026-12"
+   ],
+   "status": "pooled",
+   "games": 51,
+   "moves": 1702,
+   "figures": {
+    "all": {
+     "games": 51,
+     "moves": 1702,
+     "served": {
+      "share": 0.5687426556991775,
+      "standard_error": 0.014862408455380928
+     },
+     "untrained": {
+      "share": 0.536427732079906,
+      "standard_error": 0.013546250702674914
+     },
+     "gain": {
+      "share": 0.03231492361927144,
+      "standard_error": 0.007998778992786573
+     }
+    },
+    "opening": {
+     "games": 51,
+     "moves": 255,
+     "served": {
+      "share": 0.6274509803921569,
+      "standard_error": 0.030688623602374676
+     },
+     "untrained": {
+      "share": 0.5215686274509804,
+      "standard_error": 0.026318371349901983
+     },
+     "gain": {
+      "share": 0.10588235294117647,
+      "standard_error": 0.02929388140703232
+     }
+    },
+    "middlegame": {
+     "games": 51,
+     "moves": 487,
+     "served": {
+      "share": 0.5174537987679672,
+      "standard_error": 0.021725413543350024
+     },
+     "untrained": {
+      "share": 0.4887063655030801,
+      "standard_error": 0.022022386172200065
+     },
+     "gain": {
+      "share": 0.028747433264887063,
+      "standard_error": 0.01921495771653566
+     }
+    },
+    "endgame": {
+     "games": 46,
+     "moves": 960,
+     "served": {
+      "share": 0.5791666666666667,
+      "standard_error": 0.01973157783568445
+     },
+     "untrained": {
+      "share": 0.5645833333333333,
+      "standard_error": 0.018639693631354294
+     },
+     "gain": {
+      "share": 0.014583333333333334,
+      "standard_error": 0.009493931587662879
+     }
+    }
+   }
+  }
+ }
+}

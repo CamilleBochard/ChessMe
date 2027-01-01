@@ -1,0 +1,292 @@
+{
+ "format_version": 1,
+ "measured_on": "2027-01-01",
+ "game_files": [
+  "chesscom-2027-01-01.pgn"
+ ],
+ "served_model": {
+  "file": "maia3-5m-fine-tuned.onnx",
+  "sha256": "ec6359a069fcee8f208ff4a5b2552d41f00b09a5ae2a6e89791d979e32bc54f6",
+  "rating": 1100
+ },
+ "untrained_model": {
+  "file": "maia3-5m.onnx",
+  "sha256": "f9725c961e03e49043d507e2386ee29ceb35c2cf9c1fda19e0987cae0e7ddd06",
+  "rating": 1100
+ },
+ "games": [
+  {
+   "game_id": "chesscom:7a577c56-f8a2-11f1-947c-57f09901000f",
+   "played_at": "2026-12-15T16:13:34",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 2,
+     "untrained": 2
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 5,
+     "untrained": 3
+    },
+    "endgame": {
+     "moves": 32,
+     "served": 19,
+     "untrained": 19
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:7438532f-f8a0-11f1-9270-903ddb01000f",
+   "played_at": "2026-12-15T15:59:05",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 2
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 7,
+     "untrained": 7
+    },
+    "endgame": {
+     "moves": 48,
+     "served": 31,
+     "untrained": 31
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:60d16505-f89f-11f1-b79c-dfd0d301000f",
+   "played_at": "2026-12-15T15:51:23",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 4,
+     "untrained": 4
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 4,
+     "untrained": 4
+    },
+    "endgame": {
+     "moves": 9,
+     "served": 5,
+     "untrained": 5
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:97c4ff75-f89d-11f1-9270-903ddb01000f",
+   "played_at": "2026-12-15T15:38:36",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 2
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 8,
+     "untrained": 6
+    },
+    "endgame": {
+     "moves": 13,
+     "served": 8,
+     "untrained": 7
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:0da4b255-f89c-11f1-8dc0-ac8c1c01000f",
+   "played_at": "2026-12-15T15:27:35",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 4,
+     "untrained": 4
+    },
+    "endgame": {
+     "moves": 2,
+     "served": 1,
+     "untrained": 1
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:26b4a1eb-f89a-11f1-8dc0-ac8c1c01000f",
+   "played_at": "2026-12-15T15:13:58",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 3,
+     "untrained": 3
+    },
+    "endgame": {
+     "moves": 63,
+     "served": 24,
+     "untrained": 24
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:9428749f-f899-11f1-8be9-25a4f501000f",
+   "played_at": "2026-12-15T15:09:52",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 4,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 5,
+     "untrained": 5
+    },
+    "endgame": {
+     "moves": 2,
+     "served": 2,
+     "untrained": 2
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:197fd9df-f899-11f1-8dc0-ac8c1c01000f",
+   "played_at": "2026-12-15T15:06:26",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 2
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 5,
+     "untrained": 3
+    },
+    "endgame": {
+     "moves": 4,
+     "served": 3,
+     "untrained": 3
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:8cddb9f6-f896-11f1-9580-d1519201000f",
+   "played_at": "2026-12-15T14:48:11",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 4,
+     "untrained": 2
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 8,
+     "untrained": 5
+    },
+    "endgame": {
+     "moves": 72,
+     "served": 39,
+     "untrained": 42
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:0e386b5d-f895-11f1-a547-f8aeb201000f",
+   "played_at": "2026-12-15T14:37:29",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 4,
+     "untrained": 3
+    },
+    "endgame": {
+     "moves": 15,
+     "served": 11,
+     "untrained": 10
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:ac2eafa3-edaa-11f1-b8fd-f7d96001000f",
+   "played_at": "2026-12-01T17:14:31",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 4,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 3,
+     "untrained": 5
+    },
+    "endgame": {
+     "moves": 20,
+     "served": 12,
+     "untrained": 11
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:aeb9eb7c-eda6-11f1-b83d-0ef97601000f",
+   "played_at": "2026-12-01T16:45:57",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 3,
+     "untrained": 3
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 4,
+     "untrained": 5
+    },
+    "endgame": {
+     "moves": 18,
+     "served": 12,
+     "untrained": 11
+    }
+   }
+  },
+  {
+   "game_id": "chesscom:88f7e57f-f89c-11f1-8be9-25a4f501000f",
+   "played_at": "2026-12-15T15:31:02",
+   "by_phase": {
+    "opening": {
+     "moves": 5,
+     "served": 2,
+     "untrained": 5
+    },
+    "middlegame": {
+     "moves": 10,
+     "served": 5,
+     "untrained": 4
+    },
+    "endgame": {
+     "moves": 26,
+     "served": 12,
+     "untrained": 11
+    }
+   }
+  }
+ ]
+}
